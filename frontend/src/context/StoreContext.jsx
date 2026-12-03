@@ -242,7 +242,6 @@ export function StoreProvider({ children }) {
     getProductQty,
     toggleWishlist,
     isWishlisted,
-    wishlistProducts,
     totalItems,
     subtotal,
     discountRate,

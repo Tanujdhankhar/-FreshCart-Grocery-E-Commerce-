@@ -16,8 +16,8 @@ import RegisterPage from './pages/RegisterPage';
 
 export function AppRoutes() {
   return (
-    <AuthProvider>
-      <StoreProvider>
+    <StoreProvider>
+      <AuthProvider>
         <Routes>
           {/* Auth pages — no layout wrapper */}
           <Route path="/login" element={<LoginPage />} />
@@ -36,8 +36,8 @@ export function AppRoutes() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>
-      </StoreProvider>
-    </AuthProvider>
+      </AuthProvider>
+    </StoreProvider>
   );
 }
 

@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
 import CartDrawer from '../cart/CartDrawer';
@@ -20,7 +20,7 @@ export default function Layout({ children }) {
     <div className="min-h-screen flex flex-col bg-surface text-on-surface">
       <Header />
       <main className="w-full pt-40 bg-surface min-h-screen flex-1">
-        {children}
+        {children || <Outlet />}
       </main>
       <Footer />
       <CartDrawer />

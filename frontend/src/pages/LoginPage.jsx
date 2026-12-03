@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useStore } from '../context/StoreContext';
-import { cartApi, wishlistApi } from '../services/api';
 
 export default function LoginPage() {
   const { login } = useAuth();
